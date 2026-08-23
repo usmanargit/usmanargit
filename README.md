@@ -120,12 +120,12 @@ Highly motivated Software & IoT Engineer with **8+ years of experience** in elec
 ## 📚 Education
 
 **🎓 Bachelor's Degree (S.T)** - Electrical Engineering  
-Muhammadiyah University of Yogyakarta | GPA: 2.93/4.00 | 2014 – 2017
+Muhammadiyah University of Yogyakarta | 2014 – 2017
 - Semi-Finalist Kontes Robot Indonesia 2016 (Hexapod Robot)
 - UMY Robotic Team 2015-2016 (Electronics & Programmer)
 
 **🎓 Associate's Degree (D3)** - Electrical Engineering  
-Gadjah Mada University | GPA: 2.98/4.00 | 2010 – 2013
+Gadjah Mada University | 2010 – 2013
 - Head of Electronics Division, UGM Robotic Team KRI 2012-2013
 - Electronics Staff, UGM Robotic Team KRI 2011-2012
 - Head of Micro Club DTE UGM 2011-2012
