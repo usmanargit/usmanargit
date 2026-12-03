@@ -3,7 +3,7 @@
 <div align="center">
   
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/usmanar)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://usmantsmz.github.io/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://usmanargit.github.io/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:usmanar.tsm@gmail.com)
 
 </div>
@@ -76,36 +76,15 @@ Highly motivated Software & IoT Engineer with **8+ years of experience** in elec
 📊  Data Visualization                  |  TradingView, ThingsBoard, custom dashboards
 ```
 
-## 🏆 Achievements & Awards
-
-🥈 **2nd Place** - Kompetisi Improvement PT Harmoni Panca Utama (2019)  
-🏅 **15th Place** - Kontes Robot Pemadam Api Indonesia (Hexapod) UMY (2015)  
-🥉 **4th Place** - Lomba Cipta Teknologi Angkatan Darat (DISLITBANG AD)  
-🥇 **1st Place** - Kontes Robot Nasional Indonesia (KRI) UGM (2012)  
-🥉 **3rd Place** - Kontes Robot Indonesia Regional 3 (KRI) UNDIP (2012)
-
-## 📚 Education
-
-**🎓 Bachelor's Degree (S.T)** - Electrical Engineering  
-Muhammadiyah University of Yogyakarta | 2014 – 2017
-- Semi-Finalist Kontes Robot Indonesia 2016 (Hexapod Robot)
-- UMY Robotic Team 2015-2016 (Electronics & Programmer)
-
-**🎓 Associate's Degree (D3)** - Electrical Engineering  
-Gadjah Mada University | 2010 – 2013
-- Head of Electronics Division, UGM Robotic Team KRI 2012-2013
-- Electronics Staff, UGM Robotic Team KRI 2011-2012
-- Head of Micro Club DTE UGM 2011-2012
-
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=usmantsmz&show_icons=true&theme=dark&hide_border=true&include_all_commits=true&count_private=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=usmanargit&show_icons=true&theme=dark&hide_border=true&include_all_commits=true&count_private=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=usmantsmz&layout=compact&theme=dark&hide_border=true&langs_count=8)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=usmanargit&layout=compact&theme=dark&hide_border=true&langs_count=8)
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=usmantsmz&theme=dark&hide_border=true)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=usmanargit&theme=dark&hide_border=true)
 
 </div>
 
