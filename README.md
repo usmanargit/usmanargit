@@ -14,39 +14,6 @@
 
 Highly motivated Software & IoT Engineer with **8+ years of experience** in electronics design, embedded systems, and full-stack software development. Known for persistence, attention to detail, and the ability to solve complex technical problems. A committed team player with excellent adaptability and strong sense of ownership in delivering reliable solutions.
 
-## 💼 Professional Experience
-
-### Desktop Trading App Programmer
-**PT Investrend Infotama Indonesia** | Jakarta | *Feb 2022 – Present*
-- 📈 Developing cross-platform desktop trading applications (Windows, Linux, macOS) using **C++ & Qt Creator**
-- 🔴 Implementing real-time stock market data display from **Redis/IDX** services
-- 💹 Creating transaction widgets (buy, sell, amend, withdraw, GTC) with backend integration
-- 📊 Integrating **TradingView** technical charts via WebView
-- 📦 Publishing apps to **Microsoft Store (MSIX)** and **App Store (XCode)**
-
-### Software Engineer Supervisor
-**PT Harmoni Panca Utama** | Jakarta | *Oct 2018 – Feb 2022*
-- 🌐 Full-stack development: IT Service & GA Helpdesk using **ExtJS & CodeIgniter**
-- 📱 Native Android development: Super App (HupGo) using **Java & Android Studio**
-- 🚛 IoT: Fleet Management System for DT Trucks in mining operations
-- ⛽ IoT: Fuel Management System with **HID RFID**, **Raspberry Pi 4**, **Laravel & Bootstrap**
-- 📡 IoT: Slope Stability Monitoring using **Arduino Mega 2560**, **ESP32**, **GSM SIM808**, **LoRa** + **ThingsBoard**
-- 🔄 Migrated mobile app from **Native Java to Flutter** with **Figma UI/UX** and **Laravel backend**
-
-### Research and Development Staff
-**PT Internex Indonesia** | Jakarta | *April 2017 – Sep 2018*
-- 📍 Bluetooth Tracking System using **Texas Instruments CC2650** chip
-- 🔧 Custom Smart PLC firmware development with **STM32F407VGT6**
-- 🔌 Industrial protocols: **Modbus RTU/TCP**, **RS232/RS485**, **Ethernet**
-- 🏭 Factory automation: Counting Machine & Andon System using **STM32 & Qt Creator**
-- 🌡️ Non-contact IR temperature monitoring on **Raspberry Pi 3/4** with **Qt C++**
-
-### RnD Engineer
-**PT Stechoq Robotika Indonesia** | Yogyakarta | *Jan 2015 – Apr 2017*
-- 🔌 PCB Design: Schematic & layout for underwater DVP Robot using **Eagle PCB**
-- ⚡ 3-Phase Energy Monitoring System with **LabView** interface
-- 🤖 AGV Robot (Automatic Guided Vehicle) firmware development
-
 ## 🛠️ Tech Stack
 
 ### Programming Languages
